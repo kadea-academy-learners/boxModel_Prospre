@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    padding: 30px;
+    background-color: rgb(204, 200, 175);
+}
+
+h2 {
+    margin: 20px 0;
+    color: #333;
+}
+
+p {
+    margin-bottom: 12px; 
+}
+
+/* ----------------------
+   1. Display block
+-----------------------*/
+.container-block .box-block {
+    display: block;
+    width: 200px;
+    height: 50px;
+    background-color: red;
+    color: white;
+    text-align: center;
+    line-height: 50px;
+    margin-bottom: 10px;
+}
+
+/* ----------------------
+   2. Display inline
+-----------------------*/
+.container-inline .box-inline {
+    display: inline;
+    background-color: green;
+    color: white;
+    padding: 10px;
+    margin: 5px;
+}
+
+/* ----------------------
+   3. Display inline-block
+-----------------------*/
+.container-inlineblock .box-inlineblock {
+    display: inline-block;
+    width: 120px;
+    height: 50px;
+    background-color: orange;
+    color: white;
+    text-align: center;
+    line-height: 50px;
+    margin: 5px;
+}
+
+/* ----------------------
+   4. Display flex
+-----------------------*/
+.container-flex {
+    display: flex;
+    gap: 10px;
+    background-color: #ddd;
+    padding: 10px;
+}
+
+.container-flex .box-flex {
+    background-color: blue;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}

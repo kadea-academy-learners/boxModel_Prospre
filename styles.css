@@ -1,0 +1,42 @@
+* {
+    box-sizing : border-box;
+    padding: 0;
+    margin: 0;
+}
+
+/* Box Model */
+.box1 {
+    margin: 20px;
+    padding: 20px;
+    width: 200px;
+    border: 5px outset black;
+    background: red;
+    color: white;
+    font-size: 20px;
+    height: auto;
+    text-align: center; /* centrer le texte horizontalement */
+}
+
+/* unités relatives */
+.box2 {
+    margin: 5vh;  /* 2125px (5/100) 0.05 x 2125*/
+    padding: 2em; /* 2 x 17 */
+    width: 50%; /* 980px , (50/100) 0.5 x 980 */
+    font-size: 17px;
+    border: 3px solid blue;
+    background: rgba(209, 203, 18, 0.46);
+    text-align: center; /* centrer le texte horizontalement */
+}
+
+/* couleurs HSL */
+.box3 {
+    width: 30vw; /* 980px ( 30/100 ) 0.3 x 980 = 294*/
+    height: 100px;
+    padding: 10px;
+    border: 4px double black;
+    margin: 10px;
+    background: hsl(240, 69.20%, 25.50%);
+    color: white;
+    text-align: center; /* centrer le texte horizontalement */
+    line-height: 70px; /* centrer le texte verticalement pour cette hauteur fixe */
+}
